@@ -3,8 +3,85 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Simple Navigation</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <nav class="navbar">
+      <div class="left-nav">
+        <a class="brand" href="#">Discover</a>
+        <form class="search-form" role="search">
+          <input
+            type="search"
+            name="search"
+            placeholder="Search"
+            aria-label="Search"
+          />
+          <button type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.2" y1="16.2" x2="21" y2="21"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+      <a class="login" href="#">Log in</a>
+    </nav>
+    <section class="banner" aria-label="Featured banner">
+      <div class="background">
+        <h1>LOTS OF E-BOOKS. 100% FREE!</h1>
+      </div>
+      <p class="banner-label">FREE E-BOOKS AND DEALS</p>
+    </section>
+    <section class="book-gallery" aria-label="Free books and deals">
+      <figure>
+        <img src="book1.jpg" alt="Flashlight by Susan Choi" />
+        <figcaption>Flashlight</figcaption>
+        <p class="book-author">Susan Choi</p>
+        <p class="book-price">Free</p>
+      </figure>
+      <figure>
+        <img src="book2.jpg" alt="Wuthering Heights by Emily Bronte" />
+        <figcaption>Wuthering Heights</figcaption>
+        <p class="book-author">Emily Bronte</p>
+        <p class="book-price">Free</p>
+      </figure>
+      <figure>
+        <img src="book3.jpg" alt="Farewell, New York by Tianshi Sui" />
+        <figcaption>Farewell, New York</figcaption>
+        <p class="book-author">Tianshi Sui</p>
+        <p class="book-price">Free</p>
+      </figure>
+      <figure>
+        <img
+          src="book4.jpg"
+          alt="Harry Potter and the Chamber of Secrets by J.K. Rowling"
+        />
+        <figcaption>Harry Potter and the Chamber of Secrets</figcaption>
+        <p class="book-author">J.K. Rowling</p>
+        <p class="book-price">Free</p>
+      </figure>
+    </section>
+    <section class="genres" aria-label="Book genres">
+      <h2 class="genres-title">BROWSE GENRES</h2>
+      <div class="genre-grid">
+        <div class="genre-card">
+          <img src="genre1.jpg" alt="Romance books" />
+          <span>ROMANCE</span>
+        </div>
+        <div class="genre-card">
+          <img src="genre2.jpg" alt="Action and adventure books" />
+          <span>ACTION &amp; ADVENTURE</span>
+        </div>
+        <div class="genre-card">
+          <img src="genre3.jpg" alt="Mystery and thriller books" />
+          <span>MYSTERY &amp; THRILLER</span>
+        </div>
+        <div class="genre-card">
+          <img src="genre4.jpg" alt="Biographies and history books" />
+          <span>BIOGRAPHIES &amp; HISTORY</span>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
